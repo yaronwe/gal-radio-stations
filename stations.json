@@ -1,0 +1,473 @@
+{
+  "format": 1,
+  "version": 2026112801,
+  "stations": [
+    {
+      "id": "kan_88",
+      "frequency": 88.0,
+      "nameEn": "Kan 88",
+      "nameHe": "כאן 88",
+      "genreEn": "Rock, Indie & Jazz",
+      "genreHe": "רוק, אינדי וג׳אז",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_88.mp3",
+      "fallbackStreamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_88_SC"
+    },
+    {
+      "id": "radio_90",
+      "frequency": 90.0,
+      "nameEn": "Radio 90FM",
+      "nameHe": "רדיו 90FM",
+      "genreEn": "Regional Radio",
+      "genreHe": "רדיו אזורי",
+      "streamUrl": "https://cdn.cybercdn.live/Emtza_Haderech/Live_Audio/icecast.audio"
+    },
+    {
+      "id": "lev_hamedina",
+      "frequency": 91.0,
+      "nameEn": "Lev Hamedina 91FM",
+      "nameHe": "רדיו לב המדינה 91FM",
+      "genreEn": "Mediterranean & Mizrahi",
+      "genreHe": "ים תיכוני ומזרחית",
+      "streamUrl": "https://cdn.cybercdn.live/Lev_Hamedina/Audio/icecast.audio"
+    },
+    {
+      "id": "kol_rega",
+      "frequency": 91.5,
+      "nameEn": "Kol Rega",
+      "nameHe": "קול רגע",
+      "genreEn": "Northern Regional & Music",
+      "genreHe": "אזורי צפון ומוזיקה",
+      "streamUrl": "https://cdn.cybercdn.live/Kol_Rega/Live_Audio/icecast.audio"
+    },
+    {
+      "id": "galgalatz",
+      "frequency": 91.8,
+      "nameEn": "Galgalatz",
+      "nameHe": "גלגלצ",
+      "genreEn": "Music & Traffic",
+      "genreHe": "מוזיקה ודיווחי תנועה",
+      "streamUrl": "https://glzwizzlv.bynetcdn.com/glglz_mp3",
+      "fallbackStreamUrl": "https://glzicylv01.bynetcdn.com/glglz_mp3"
+    },
+    {
+      "id": "kol_barama",
+      "frequency": 92.1,
+      "nameEn": "Kol Barama",
+      "nameHe": "קול ברמה",
+      "genreEn": "Jewish & Talk",
+      "genreHe": "יהדות ואקטואליה",
+      "streamUrl": "https://cdn.cybercdn.live/Kol_Barama/Live_Audio/icecast.audio"
+    },
+    {
+      "id": "kol_chai",
+      "frequency": 93.0,
+      "nameEn": "Radio Kol Chai",
+      "nameHe": "רדיו קול חי",
+      "genreEn": "Jewish News & Music",
+      "genreHe": "חדשות ומוזיקה יהודית",
+      "streamUrl": "https://media2.93fm.co.il/live-new",
+      "fallbackStreamUrl": "https://live.kcm.fm/live-new"
+    },
+    {
+      "id": "galei_israel",
+      "frequency": 94.0,
+      "nameEn": "Galei Israel 94FM",
+      "nameHe": "רדיו גלי ישראל 94FM",
+      "genreEn": "Regional News & Music",
+      "genreHe": "חדשות ומוזיקה אזורית",
+      "streamUrl": "https://cdn.cybercdn.live/Galei_Israel/Live/icecast.audio"
+    },
+    {
+      "id": "kan_kol_hamusica",
+      "frequency": 94.4,
+      "nameEn": "Kan Kol HaMusica",
+      "nameHe": "כאן קול המוסיקה",
+      "genreEn": "Classical Music",
+      "genreHe": "מוזיקה קלאסית",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_KOL_HAMUSICA.mp3",
+      "fallbackStreamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_KOL_HAMUSICA_SC"
+    },
+    {
+      "id": "kan_bet",
+      "frequency": 95.5,
+      "nameEn": "Kan Bet",
+      "nameHe": "כאן ב׳",
+      "genreEn": "News & Current Affairs",
+      "genreHe": "חדשות ואקטואליה",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_BET.mp3",
+      "fallbackStreamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_BET_SC"
+    },
+    {
+      "id": "radios_nostalgia",
+      "frequency": 96.3,
+      "nameEn": "Radios Nostalgia 96.3FM",
+      "nameHe": "רדיוס נוסטלגי 96.3FM",
+      "genreEn": "Nostalgia & Oldies",
+      "genreHe": "נוסטלגיה ולהיטי עבר",
+      "streamUrl": "https://cdna.streamgates.net/radios-audio/Nostalgia_963fm/icecast.audio"
+    },
+    {
+      "id": "galei_zahal",
+      "frequency": 96.6,
+      "nameEn": "Galei Zahal (Galatz)",
+      "nameHe": "גלי צה״ל",
+      "genreEn": "News, Culture & Talk",
+      "genreHe": "חדשות, תרבות ואקטואליה",
+      "streamUrl": "https://glzwizzlv.bynetcdn.com/glz_mp3",
+      "fallbackStreamUrl": "https://glzicylv01.bynetcdn.com/glz_mp3"
+    },
+    {
+      "id": "radio_darom",
+      "frequency": 97.0,
+      "nameEn": "Radio Darom 97FM",
+      "nameHe": "רדיו דרום 97FM",
+      "genreEn": "Southern Regional & Music",
+      "genreHe": "אזורי דרום ומוזיקה",
+      "streamUrl": "https://cdn.cybercdn.live/Darom_97FM/Live/icecast.audio"
+    },
+    {
+      "id": "kan_gimel",
+      "frequency": 97.8,
+      "nameEn": "Kan Gimel",
+      "nameHe": "כאן גימל",
+      "genreEn": "Israeli Music",
+      "genreHe": "מוזיקה ישראלית",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_GIMMEL.mp3",
+      "fallbackStreamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_GIMMEL_SC"
+    },
+    {
+      "id": "eco_99",
+      "frequency": 99.0,
+      "nameEn": "Eco 99 FM",
+      "nameHe": "אקו 99FM",
+      "genreEn": "Chill & Green Hits",
+      "genreHe": "להיטים ומוזיקה ירוקה",
+      "streamUrl": "https://99.livecdn.biz/99fm_aac",
+      "fallbackStreamUrl": "https://eco-live.mediacast.co.il/99fm_aac"
+    },
+    {
+      "id": "radius_100",
+      "frequency": 100.0,
+      "nameEn": "Radius 100FM",
+      "nameHe": "רדיוס 100FM",
+      "genreEn": "Pop & Top 40",
+      "genreHe": "פופ ולהיטים",
+      "streamUrl": "https://cdn.cybercdn.live/Radios_100FM/Audio/icecast.audio"
+    },
+    {
+      "id": "radio_jerusalem",
+      "frequency": 101.0,
+      "nameEn": "Radio Jerusalem 101FM",
+      "nameHe": "רדיו ירושלים 101FM",
+      "genreEn": "Jerusalem Regional & Hits",
+      "genreHe": "אזורי ירושלים ולהיטים",
+      "streamUrl": "https://radio.streamgates.net/stream/101fm"
+    },
+    {
+      "id": "radio_1015",
+      "frequency": 101.5,
+      "nameEn": "Radio 101.5",
+      "nameHe": "רדיו 101.5",
+      "genreEn": "Israeli Mediterranean Music",
+      "genreHe": "מוזיקה ישראלית ים-תיכונית",
+      "streamUrl": "https://cdn.cybercdn.live/Hatahana_1015/Live_Audio/icecast.audio"
+    },
+    {
+      "id": "radio_tel_aviv",
+      "frequency": 102.0,
+      "nameEn": "Radio Tel Aviv 102FM",
+      "nameHe": "רדיו תל אביב 102FM",
+      "genreEn": "Hits, Morning Shows & Talk",
+      "genreHe": "להיטים, תוכניות בוקר ובידור",
+      "streamUrl": "https://102.livecdn.biz/102fm_aac"
+    },
+    {
+      "id": "radio_103",
+      "frequency": 103.0,
+      "nameEn": "103FM",
+      "nameHe": "רדיו 103FM",
+      "genreEn": "Talk, Sports & Opinion",
+      "genreHe": "שיחות, ספורט ואקטואליה",
+      "streamUrl": "https://cdn.cybercdn.live/103FM/Live/icecast.audio"
+    },
+    {
+      "id": "radio_tzafon",
+      "frequency": 104.5,
+      "nameEn": "Radio Tzafon 104.5FM",
+      "nameHe": "רדיו צפון 104.5FM",
+      "genreEn": "Northern Regional & Music",
+      "genreHe": "אזורי צפון ומוזיקה",
+      "streamUrl": "https://radio.streamgates.net/stream/1045fm"
+    },
+    {
+      "id": "radio_haifa",
+      "frequency": 107.5,
+      "nameEn": "Radio Haifa 107.5",
+      "nameHe": "רדיו חיפה 107.5",
+      "genreEn": "Northern Regional & Music",
+      "genreHe": "אזורי צפון ומוזיקה",
+      "streamUrl": "https://1075.livecdn.biz/radiohaifa"
+    },
+    {
+      "id": "rb_49aa910d-859e-4f2b-a1ca-04f163de07bb",
+      "nameEn": "100fm - 100% Movies",
+      "nameHe": "100fm - 100% Movies",
+      "genreEn": "Movie music • Music",
+      "genreHe": "Movie music • Music",
+      "streamUrl": "http://gb25.streamgates.net/radios-audio/100Movies/icecast.audio"
+    },
+    {
+      "id": "rb_1a524655-ad7a-454b-ac8d-855188b740a3",
+      "nameEn": "AVIVmedia",
+      "nameHe": "AVIVmedia",
+      "genreEn": "Electronic • Trance",
+      "genreHe": "Electronic • Trance",
+      "streamUrl": "http://176.9.7.145:8127/stream",
+      "artworkUrl": "https://u.jimcdn.com/cms/o/se2cdc31361e4fa6c/img/favicon.png?t=1401133514"
+    },
+    {
+      "id": "rb_0eb7423c-bb73-4772-8d12-ea602e875d9f",
+      "nameEn": "Hedva Shaltiel",
+      "nameHe": "Hedva Shaltiel",
+      "genreEn": "Israeli Radio",
+      "genreHe": "רדיו ישראלי",
+      "streamUrl": "https://icecast.live/ivr"
+    },
+    {
+      "id": "rb_b1a2d866-eeff-427f-9d92-f53b290e16c9",
+      "nameEn": "Ivri 6",
+      "nameHe": "Ivri 6",
+      "genreEn": "Israeli Radio",
+      "genreHe": "רדיו ישראלי",
+      "streamUrl": "https://streaming.radio.co/sa06221901/listen"
+    },
+    {
+      "id": "rb_fe0b12d8-2953-11e9-a80b-52543be04c81",
+      "nameEn": "Kabbalah Fr",
+      "nameHe": "Kabbalah Fr",
+      "genreEn": "Cabale • Kabbalah",
+      "genreHe": "Cabale • Kabbalah",
+      "streamUrl": "http://icecast.kab.tv/live1-spa-574bcfd5.mp3"
+    },
+    {
+      "id": "rb_5f9d9e6b-20ff-4901-98bc-fd42bcbee477",
+      "nameEn": "Kan Tarbut",
+      "nameHe": "כאן תרבות",
+      "genreEn": "Israeli Radio",
+      "genreHe": "רדיו ישראלי",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_TARBUT.mp3?dist"
+    },
+    {
+      "id": "rb_abfcd777-432c-4c66-b622-d8582080e743",
+      "nameEn": "Mizrahit FM Best",
+      "nameHe": "Mizrahit FM Best",
+      "genreEn": "Israeli Radio",
+      "genreHe": "רדיו ישראלי",
+      "streamUrl": "http://rs.mizrahit.fm:7777/arabellavie",
+      "artworkUrl": "https://mizrahit.fm/wp-content/uploads/2020/04/diki-logo-official-e1734684643817-700x525.jpg"
+    },
+    {
+      "id": "rb_a46e3a39-40cc-441f-b9f6-9fbaecaa4de3",
+      "nameEn": "Nachman",
+      "nameHe": "Nachman",
+      "genreEn": "Israeli Radio",
+      "genreHe": "רדיו ישראלי",
+      "streamUrl": "https://cast.breslevforyou.co.il/listen/radiobreslev/radio.mp3",
+      "artworkUrl": "https://breslevforyou.co.il/assets/favicon/favicon-512x512.png"
+    },
+    {
+      "id": "rb_692ae6f6-a6bd-4b69-991c-818a674b0e20",
+      "nameEn": "Radio 100% 90s",
+      "nameHe": "Radio 100% 90s",
+      "genreEn": "90s • Classic hits",
+      "genreHe": "90s • Classic hits",
+      "streamUrl": "https://gb25.streamgates.net/radios-audio/10090s/icecast.audio"
+    },
+    {
+      "id": "rb_03a782b9-13b8-462a-9da5-0a19a7f44a0f",
+      "nameEn": "Radio Love Soft Romantic",
+      "nameHe": "Radio Love Soft Romantic",
+      "genreEn": "Easy listening • Love",
+      "genreHe": "Easy listening • Love",
+      "streamUrl": "https://liveradio.co.il:9000/stream",
+      "artworkUrl": "https://radiolove.co.il/favicon.ico"
+    },
+    {
+      "id": "rb_508a19e3-3d7b-4b0c-9d75-cb7c228522b0",
+      "nameEn": "Radio Nahariya",
+      "nameHe": "Radio Nahariya",
+      "genreEn": "International",
+      "genreHe": "International",
+      "streamUrl": "https://cast.radionahariya.com:8443/main.mp3",
+      "artworkUrl": "https://www.radionahariya.com/assets/icons/apple-touch-icon.png"
+    },
+    {
+      "id": "rb_12bdb972-b398-4b3b-b7bd-c960ee884b78",
+      "nameEn": "Radio Nas",
+      "nameHe": "Radio Nas",
+      "genreEn": "Israeli Radio",
+      "genreHe": "רדיו ישראלי",
+      "streamUrl": "https://cdna.streamgates.net/RadioNas/Live-Audio/icecast.audio"
+    },
+    {
+      "id": "rb_66ddc564-98ec-4901-a9e7-91fc2e64fcaa",
+      "nameEn": "Radio Qualita",
+      "nameHe": "Radio Qualita",
+      "genreEn": "Israeli Radio",
+      "genreHe": "רדיו ישראלי",
+      "streamUrl": "https://www.radioking.com/play/radio-qualita",
+      "artworkUrl": "https://static.wixstatic.com/media/9faaae_a396c0df8aa54320bd31c04ddaab6b3c~mv2.png/v1/fill/w_426,h_160,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9faaae_a396c0df8aa54320bd31c04ddaab6b3c~mv2.png"
+    },
+    {
+      "id": "rb_b5b9d7ed-2c9f-4f8a-98ac-440631f2b100",
+      "nameEn": "Radio Sahar",
+      "nameHe": "Radio Sahar",
+      "genreEn": "Alternative rock • Classic rock",
+      "genreHe": "Alternative rock • Classic rock",
+      "streamUrl": "https://live.ecast.co.il/stream/sahar/stream",
+      "artworkUrl": "https://radiosahar.co.il/images/logo.png"
+    },
+    {
+      "id": "rb_e35759c0-9e8f-422d-8da4-46d032c64e4e",
+      "nameEn": "RadioPlus",
+      "nameHe": "RadioPlus",
+      "genreEn": "Israeli Radio",
+      "genreHe": "רדיו ישראלי",
+      "streamUrl": "http://s3.yesstreaming.net:7049/stream"
+    },
+    {
+      "id": "rb_962f863e-0601-11e8-ae97-52543be04c81",
+      "nameEn": "Radios 100FM",
+      "nameHe": "Radios 100FM",
+      "genreEn": "Workout",
+      "genreHe": "Workout",
+      "streamUrl": "http://gb25.streamgates.net/radios-audio/100Workout/icecast.audio",
+      "artworkUrl": "https://digital.100fm.co.il/logo192.png"
+    },
+    {
+      "id": "rb_d81cba95-90cb-493c-b921-133ab74daa0f",
+      "nameEn": "Rak Musica",
+      "nameHe": "Rak Musica",
+      "genreEn": "Israeli Radio",
+      "genreHe": "רדיו ישראלי",
+      "streamUrl": "https://play.radioking.io/rak-musica/670240",
+      "artworkUrl": "https://rak-musica.webnode.be/"
+    },
+    {
+      "id": "rb_00355ea7-ab3b-4789-bc03-ebe0107015bf",
+      "nameEn": "Star 33 Radiostation",
+      "nameHe": "Star 33 Radiostation",
+      "genreEn": "Israeli Radio",
+      "genreHe": "רדיו ישראלי",
+      "streamUrl": "https://online.star33radio.com:1115/stream",
+      "artworkUrl": "https://drive.google.com/file/d/1jrJxOLRQU3ffbWUt0NNNi9LRlpKYUBF2/view?usp=drive_link"
+    },
+    {
+      "id": "rb_e77ab056-eda4-4438-8e0f-6e8522e75343",
+      "nameEn": "Ze Rock Radio",
+      "nameHe": "Ze Rock Radio",
+      "genreEn": "Indy • Metal",
+      "genreHe": "Indy • Metal",
+      "streamUrl": "https://rocky.kupernet.com/stream",
+      "artworkUrl": "https://zerockradio.com/favicon.ico"
+    },
+    {
+      "id": "rb_23f2df70-a018-4aa0-a1f6-3fb497cf9d53",
+      "nameEn": "Мессианское радио Орэну",
+      "nameHe": "Мессианское радио Орэну",
+      "genreEn": "Christian",
+      "genreHe": "Christian",
+      "streamUrl": "https://listen7.myradio24.com/orenu",
+      "artworkUrl": "https://orenu.co.il/wp-content/uploads/2022/02/Radio_Orenu_2022_4.png"
+    },
+    {
+      "id": "rb_80d7414f-1ff8-4c1a-b081-6888a7bcf564",
+      "nameEn": "Hakatze",
+      "nameHe": "הקצה",
+      "genreEn": "Ilstations",
+      "genreHe": "Ilstations",
+      "streamUrl": "http://kzradio.mediacast.co.il/kzradio_live/kzradio/icecast.audio",
+      "artworkUrl": "https://www.kzradio.net/wp-content/uploads/2018/11/kzlogo.jpg"
+    },
+    {
+      "id": "rb_20818139-130d-4179-abba-a8020933ab19",
+      "nameEn": "Kan Reka",
+      "nameHe": "כאן רקע",
+      "genreEn": "Amharic • Foreign languages",
+      "genreHe": "Amharic • Foreign languages",
+      "streamUrl": "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/radio/kan_reka/live.livx/playlist.m3u8?renditions"
+    },
+    {
+      "id": "rb_60f56ca4-3e39-45a6-ad94-cee362330fd5",
+      "nameEn": "Noshmim Mizrahit",
+      "nameHe": "נושמים מזרחית",
+      "genreEn": "Ilstations • Oriental",
+      "genreHe": "Ilstations • Oriental",
+      "streamUrl": "http://www.rs.mizrahit.fm:7777/",
+      "artworkUrl": "https://www.mizrahit.fm/wp-content/uploads/2014/03/favicon.png"
+    },
+    {
+      "id": "rb_8c009e29-7a57-4695-9bd7-7ed39b5dd470",
+      "nameEn": "Kabbalah eng",
+      "nameHe": "קבלה לעם אנגלית",
+      "genreEn": "Ilstations",
+      "genreHe": "Ilstations",
+      "streamUrl": "http://icecast.kab.tv/live1-eng-574bcfd5.mp3",
+      "artworkUrl": "https://upload.wikimedia.org/wikipedia/en/4/46/Bnei_Baruch.png"
+    },
+    {
+      "id": "rb_268e07ee-b1b5-4604-9b13-53c6e167abad",
+      "nameEn": "Kabbalah heb",
+      "nameHe": "קבלה לעם עברית",
+      "genreEn": "Ilstations",
+      "genreHe": "Ilstations",
+      "streamUrl": "http://icecast.kab.tv/live1-heb-574bcfd5.mp3",
+      "artworkUrl": "https://upload.wikimedia.org/wikipedia/en/4/46/Bnei_Baruch.png"
+    },
+    {
+      "id": "rb_7be389c9-5e57-46ec-a607-c8dbb04b0f4e",
+      "nameEn": "Kabbalah fre",
+      "nameHe": "קבלה לעם צרפתית",
+      "genreEn": "Ilstations",
+      "genreHe": "Ilstations",
+      "streamUrl": "http://icecast.kab.tv/live1-fre-574bcfd5.mp3",
+      "artworkUrl": "https://upload.wikimedia.org/wikipedia/en/4/46/Bnei_Baruch.png"
+    },
+    {
+      "id": "rb_b0bb7dd9-f47a-4da3-9546-ad7fb54c19ca",
+      "nameEn": "Kabbalah rus",
+      "nameHe": "קבלה לעם רוסית",
+      "genreEn": "Ilstations",
+      "genreHe": "Ilstations",
+      "streamUrl": "http://icecast.kab.tv/live1-rus-574bcfd5.mp3",
+      "artworkUrl": "https://upload.wikimedia.org/wikipedia/en/4/46/Bnei_Baruch.png"
+    },
+    {
+      "id": "rb_7390f369-9957-4ec2-bd83-cb28bac23302",
+      "nameEn": "Kol Chai Music",
+      "nameHe": "קול חי מיוזיק",
+      "genreEn": "Jewish • Music",
+      "genreHe": "Jewish • Music",
+      "streamUrl": "https://media2.93fm.co.il/livemusic",
+      "artworkUrl": "http://kcm.fm/favicon.ico"
+    },
+    {
+      "id": "rb_712c3a1d-8387-4cf1-b354-4be74b153ee0",
+      "nameEn": "kol-play",
+      "nameHe": "קול פליי",
+      "genreEn": "Israeli Radio",
+      "genreHe": "רדיו ישראלי",
+      "streamUrl": "https://cdn.cybercdn.live/Kol_Barama/Music/icecast.audio",
+      "artworkUrl": "https://kol-play.co.il/wp-content/themes/kolplay/images/fv-icon.png"
+    },
+    {
+      "id": "rb_3b20727f-de34-40b3-84ba-f7ba1ed9821b",
+      "nameEn": "اذاعة الشمس - A-Shams",
+      "nameHe": "اذاعة الشمس - A-Shams",
+      "genreEn": "Ilstations",
+      "genreHe": "Ilstations",
+      "streamUrl": "https://cdna.streamgates.net/Ashams/Live/icecast.audio",
+      "artworkUrl": "https://s.ashams.com/static/css/images/logo-header.png"
+    }
+  ]
+}
