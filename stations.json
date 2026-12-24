@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": 2026112802,
+  "version": 2026122401,
   "stations": [
     {
       "id": "kan_88",
@@ -214,7 +214,7 @@
       "nameHe": "אביב מדיה",
       "genreEn": "Electronic & Trance",
       "genreHe": "אלקטרוני וטראנס",
-      "streamUrl": "http://176.9.7.145:8127/stream",
+      "streamUrl": "http://equinox.shoutca.st:8127/stream",
       "artworkUrl": "https://u.jimcdn.com/cms/o/se2cdc31361e4fa6c/img/favicon.png?t=1401133514"
     },
     {
