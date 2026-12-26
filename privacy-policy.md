@@ -1,3 +1,8 @@
+---
+layout: policy
+title: Privacy Policy for Gal Radio
+---
+
 # Privacy Policy for Gal Radio
 
 **Effective date:** December 26, 2026
