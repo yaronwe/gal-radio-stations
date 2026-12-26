@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": 2026122401,
+  "version": 2026122501,
   "stations": [
     {
       "id": "kan_88",
@@ -439,8 +439,7 @@
       "nameHe": "רק מוזיקה",
       "genreEn": "Israeli Music",
       "genreHe": "מוזיקה ישראלית",
-      "streamUrl": "https://play.radioking.io/rak-musica/670240",
-      "artworkUrl": "https://rak-musica.webnode.be/"
+      "streamUrl": "https://play.radioking.io/rak-musica/670240"
     },
     {
       "id": "rb_00355ea7-ab3b-4789-bc03-ebe0107015bf",
@@ -448,8 +447,7 @@
       "nameHe": "סטאר 33",
       "genreEn": "Russian-language Music",
       "genreHe": "מוזיקה ברוסית",
-      "streamUrl": "https://online.star33radio.com:1115/stream",
-      "artworkUrl": "https://drive.google.com/file/d/1jrJxOLRQU3ffbWUt0NNNi9LRlpKYUBF2/view?usp=drive_link"
+      "streamUrl": "https://online.star33radio.com:1115/stream"
     },
     {
       "id": "rb_e77ab056-eda4-4438-8e0f-6e8522e75343",
