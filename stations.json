@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": 2026122501,
+  "version": 2026122701,
   "stations": [
     {
       "id": "kan_88",
@@ -46,8 +46,8 @@
       "nameHe": "גלגלצ",
       "genreEn": "Music & Traffic",
       "genreHe": "מוזיקה ודיווחי תנועה",
-      "streamUrl": "https://glzwizzlv.bynetcdn.com/glglz_mp3",
-      "fallbackStreamUrl": "https://glzicylv01.bynetcdn.com/glglz_mp3"
+      "streamUrl": "https://glzicylv01.bynetcdn.com/glglz_mp3",
+      "fallbackStreamUrl": "https://glzwizzlv.bynetcdn.com/glglz_mp3"
     },
     {
       "id": "kol_barama",
