@@ -6,6 +6,11 @@ https://raw.githubusercontent.com/yaronwe/gal-radio-stations/main/stations.json
 
 Don't edit this file by hand. Change the stations in the gal-radio app repo, raise the version, export the file with `dart run tool/export_stations.dart`, and replace it here. The steps are in `stations/README.md` in the app repo.
 
+## Pages the app links to
+
+- `privacy-policy.md`: the privacy policy.
+- `open-source-licenses.html`: licenses of the software in the app. Don't edit it by hand: the app repo writes it with `dart run tool/export_licenses.dart`.
+
 ## Daily check
 
 The **Check stations** workflow tests every stream once a day.
